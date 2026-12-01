@@ -57,7 +57,7 @@ Parameters
  <li><span class="li-head">_gui_meta</span> Gui meta. <span class="li-normal">type: str</span>
  <a id='label0' href="javascript:ContentClick('label1', 'label0');" onmouseover="ContentPreview('label1');" onmouseout="ContentUnpreview('label1');" title="click to collapse or expand..."> more... </a>
  <div id="label1" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> v8.0.0</code></p>
  </div>
  </li>
  <li><span class="li-head">auth_password</span> <b>(Alias name: auth-password)</b>  Password to connect to fsso agent. <span class="li-normal">type: list</span>

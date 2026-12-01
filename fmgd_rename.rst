@@ -67,6 +67,15 @@ Parameters
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
         </li>
+        <li><span class="li-required">application_classification</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">application_classificationrule</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">application_classificationscope</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">application_custom</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
@@ -848,6 +857,9 @@ Parameters
             <span class="li-normal">v7.4.3->v7.4.6</span>,
             <span class="li-normal">v7.4.8->latest</span>
         </li>
+        <li><span class="li-required">guinotifications_eventalerts</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">icap_localserver_icapservice</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
@@ -939,9 +951,15 @@ Parameters
         <li><span class="li-required">log_customformat_logtemplates</span> - available versions:
             <span class="li-normal">v8.0.0->latest</span>
         </li>
+        <li><span class="li-required">log_disk_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">log_disk_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">log_fortianalyzer2_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">log_fortianalyzer2_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -951,6 +969,9 @@ Parameters
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">log_fortianalyzer3_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">log_fortianalyzer3_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
@@ -959,9 +980,15 @@ Parameters
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">log_fortianalyzer_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">log_fortianalyzer_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">log_fortianalyzer_overridefilter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">log_fortianalyzer_overridefilter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -975,21 +1002,36 @@ Parameters
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">log_fortiguard_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">log_fortiguard_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">log_fortiguard_overridefilter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">log_fortiguard_overridefilter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">log_memory_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">log_memory_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">log_nulldevice_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">log_nulldevice_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">log_syslogd2_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">log_syslogd2_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -1015,6 +1057,9 @@ Parameters
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
         </li>
+        <li><span class="li-required">log_syslogd3_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">log_syslogd3_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
@@ -1038,6 +1083,9 @@ Parameters
         <li><span class="li-required">log_syslogd3_setting_logtemplates</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
+        </li>
+        <li><span class="li-required">log_syslogd4_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">log_syslogd4_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -1063,9 +1111,15 @@ Parameters
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
         </li>
+        <li><span class="li-required">log_syslogd_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">log_syslogd_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">log_syslogd_overridefilter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">log_syslogd_overridefilter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -1098,6 +1152,9 @@ Parameters
         <li><span class="li-required">log_threatweight_web</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
+        </li>
+        <li><span class="li-required">log_webtrends_filter_excludelist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">log_webtrends_filter_freestyle</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -1251,6 +1308,9 @@ Parameters
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">router_bgp_rpkiserver</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">router_communitylist</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
@@ -1298,6 +1358,12 @@ Parameters
         <li><span class="li-required">router_keychain_key</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">router_largecommunitylist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">router_largecommunitylist_rule</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">router_multicast6_interface</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -1520,6 +1586,9 @@ Parameters
         <li><span class="li-required">router_static6</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">router_vrf</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">sctpfilter_profile</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
@@ -1852,6 +1921,12 @@ Parameters
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">system_alarm_groups</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">system_alarm_groups_fwpolicyviolations</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">system_alias</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
@@ -1943,6 +2018,18 @@ Parameters
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
         </li>
+        <li><span class="li-required">system_devicemonitormaclist</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">system_devicemonitormaclist_entries</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">system_devicestatusmonitor</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">system_devicestatusmonitor_filters</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">system_deviceupgradeexemptions</span> - available versions:
             <span class="li-normal">v7.6.4->latest</span>
         </li>
@@ -2017,7 +2104,8 @@ Parameters
         </li>
         <li><span class="li-required">system_externalresource</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
-            <span class="li-normal">v7.6.4->v7.6.7</span>
+            <span class="li-normal">v7.6.4->v7.6.7</span>,
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">system_fabricvpn_advertisedsubnets</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -2104,9 +2192,18 @@ Parameters
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">system_ipam_pool</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">system_ipam_pool6</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">system_ipam_pools</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">system_ipam_rule</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">system_ipam_rules</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -2143,6 +2240,9 @@ Parameters
         <li><span class="li-required">system_linkmonitor_serverlist</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
             <span class="li-normal">v7.4.3->latest</span>
+        </li>
+        <li><span class="li-required">system_linksyncgroup</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">system_lldp_networkpolicy</span> - available versions:
             <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -2613,6 +2713,36 @@ Parameters
         <li><span class="li-required">virtualpatch_profile_exemption</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
             <span class="li-normal">v7.6.4->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice_autoattendant</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice_autoattendant_keyaction</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice_extensionringgroup</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice_extensionuser</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice_routerstatic</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice_soundfile</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice_systeminterface</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice_trunksippeer</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_promptlanguage</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_voiceprofile</span> - available versions:
+            <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">voip_profile</span> - available versions:
             <span class="li-normal">v7.4.8->v7.4.11</span>,
@@ -3342,6 +3472,24 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">categories</span></li>
+        </ul>
+        <li><span class="li-normal">params for application_classification:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">classification</span></li>
+        </ul>
+        <li><span class="li-normal">params for application_classificationrule:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">classification-rule</span></li>
+        </ul>
+        <li><span class="li-normal">params for application_classificationscope:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">classification-scope</span></li>
         </ul>
         <li><span class="li-normal">params for application_custom:</span></li>
         <ul class="ul-self">
@@ -4614,6 +4762,11 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">rat-timeout-profile</span></li>
         </ul>
+        <li><span class="li-normal">params for guinotifications_eventalerts:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">event-alerts</span></li>
+        </ul>
         <li><span class="li-normal">params for icap_localserver_icapservice:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
@@ -4759,11 +4912,22 @@ Parameters
             <li><span class="li-normal">custom-format</span></li>
             <li><span class="li-normal">log-templates</span></li>
         </ul>
+        <li><span class="li-normal">params for log_disk_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
+        </ul>
         <li><span class="li-normal">params for log_disk_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">free-style</span></li>
+        </ul>
+        <li><span class="li-normal">params for log_fortianalyzer2_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
         </ul>
         <li><span class="li-normal">params for log_fortianalyzer2_filter_freestyle:</span></li>
         <ul class="ul-self">
@@ -4776,6 +4940,11 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">free-style</span></li>
         </ul>
+        <li><span class="li-normal">params for log_fortianalyzer3_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
+        </ul>
         <li><span class="li-normal">params for log_fortianalyzer3_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
@@ -4787,10 +4956,21 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">free-style</span></li>
         </ul>
+        <li><span class="li-normal">params for log_fortianalyzer_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
+        </ul>
         <li><span class="li-normal">params for log_fortianalyzer_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">free-style</span></li>
+        </ul>
+        <li><span class="li-normal">params for log_fortianalyzer_overridefilter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
         </ul>
         <li><span class="li-normal">params for log_fortianalyzer_overridefilter_freestyle:</span></li>
         <ul class="ul-self">
@@ -4809,10 +4989,21 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">free-style</span></li>
         </ul>
+        <li><span class="li-normal">params for log_fortiguard_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
+        </ul>
         <li><span class="li-normal">params for log_fortiguard_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">free-style</span></li>
+        </ul>
+        <li><span class="li-normal">params for log_fortiguard_overridefilter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
         </ul>
         <li><span class="li-normal">params for log_fortiguard_overridefilter_freestyle:</span></li>
         <ul class="ul-self">
@@ -4820,17 +5011,34 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">free-style</span></li>
         </ul>
+        <li><span class="li-normal">params for log_memory_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
+        </ul>
         <li><span class="li-normal">params for log_memory_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">free-style</span></li>
         </ul>
+        <li><span class="li-normal">params for log_nulldevice_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
+        </ul>
         <li><span class="li-normal">params for log_nulldevice_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">free-style</span></li>
+        </ul>
+        <li><span class="li-normal">params for log_syslogd2_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
         </ul>
         <li><span class="li-normal">params for log_syslogd2_filter_freestyle:</span></li>
         <ul class="ul-self">
@@ -4865,6 +5073,11 @@ Parameters
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">log-templates</span></li>
         </ul>
+        <li><span class="li-normal">params for log_syslogd3_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
+        </ul>
         <li><span class="li-normal">params for log_syslogd3_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
@@ -4897,6 +5110,11 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">log-templates</span></li>
+        </ul>
+        <li><span class="li-normal">params for log_syslogd4_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
         </ul>
         <li><span class="li-normal">params for log_syslogd4_filter_freestyle:</span></li>
         <ul class="ul-self">
@@ -4931,10 +5149,21 @@ Parameters
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">log-templates</span></li>
         </ul>
+        <li><span class="li-normal">params for log_syslogd_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
+        </ul>
         <li><span class="li-normal">params for log_syslogd_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">free-style</span></li>
+        </ul>
+        <li><span class="li-normal">params for log_syslogd_overridefilter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
         </ul>
         <li><span class="li-normal">params for log_syslogd_overridefilter_freestyle:</span></li>
         <ul class="ul-self">
@@ -4981,6 +5210,11 @@ Parameters
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">web</span></li>
+        </ul>
+        <li><span class="li-normal">params for log_webtrends_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">exclude-list</span></li>
         </ul>
         <li><span class="li-normal">params for log_webtrends_filter_freestyle:</span></li>
         <ul class="ul-self">
@@ -5223,6 +5457,12 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">network6</span></li>
         </ul>
+        <li><span class="li-normal">params for router_bgp_rpkiserver:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">rpki-server</span></li>
+        </ul>
         <li><span class="li-normal">params for router_communitylist:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
@@ -5297,6 +5537,19 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">key-chain</span></li>
             <li><span class="li-normal">key</span></li>
+        </ul>
+        <li><span class="li-normal">params for router_largecommunitylist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">largecommunity-list</span></li>
+        </ul>
+        <li><span class="li-normal">params for router_largecommunitylist_rule:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">largecommunity-list</span></li>
+            <li><span class="li-normal">rule</span></li>
         </ul>
         <li><span class="li-normal">params for router_multicast6_interface:</span></li>
         <ul class="ul-self">
@@ -5659,6 +5912,12 @@ Parameters
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">static6</span></li>
+        </ul>
+        <li><span class="li-normal">params for router_vrf:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">vrf</span></li>
         </ul>
         <li><span class="li-normal">params for sctpfilter_profile:</span></li>
         <ul class="ul-self">
@@ -6140,18 +6399,21 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">traffic-sniffer</span></li>
             <li><span class="li-normal">target-ip</span></li>
         </ul>
         <li><span class="li-normal">params for switchcontroller_trafficsniffer_targetmac:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">traffic-sniffer</span></li>
             <li><span class="li-normal">target-mac</span></li>
         </ul>
         <li><span class="li-normal">params for switchcontroller_trafficsniffer_targetport:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">traffic-sniffer</span></li>
             <li><span class="li-normal">target-port</span></li>
         </ul>
         <li><span class="li-normal">params for switchcontroller_virtualportpool:</span></li>
@@ -6207,6 +6469,19 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">affinity-packet-redistribution</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_alarm_groups:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">groups</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_alarm_groups_fwpolicyviolations:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">groups</span></li>
+            <li><span class="li-normal">fw-policy-violations</span></li>
         </ul>
         <li><span class="li-normal">params for system_alias:</span></li>
         <ul class="ul-self">
@@ -6336,6 +6611,32 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">custom-language</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicemonitormaclist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">device-monitor-maclist</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicemonitormaclist_entries:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">device-monitor-maclist</span></li>
+            <li><span class="li-normal">entries</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicestatusmonitor:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">device-status-monitor</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicestatusmonitor_filters:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">device-status-monitor</span></li>
+            <li><span class="li-normal">filters</span></li>
         </ul>
         <li><span class="li-normal">params for system_deviceupgradeexemptions:</span></li>
         <ul class="ul-self">
@@ -6591,10 +6892,25 @@ Parameters
             <li><span class="li-normal">interface</span></li>
             <li><span class="li-normal">wifi-networks</span></li>
         </ul>
+        <li><span class="li-normal">params for system_ipam_pool:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">pool</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_ipam_pool6:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">pool6</span></li>
+        </ul>
         <li><span class="li-normal">params for system_ipam_pools:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">pools</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_ipam_rule:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">rule</span></li>
         </ul>
         <li><span class="li-normal">params for system_ipam_rules:</span></li>
         <ul class="ul-self">
@@ -6647,6 +6963,11 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">link-monitor</span></li>
             <li><span class="li-normal">server-list</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_linksyncgroup:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">link-sync-group</span></li>
         </ul>
         <li><span class="li-normal">params for system_lldp_networkpolicy:</span></li>
         <ul class="ul-self">
@@ -7350,6 +7671,75 @@ Parameters
             <li><span class="li-normal">vdom</span></li>
             <li><span class="li-normal">profile</span></li>
             <li><span class="li-normal">exemption</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_autoattendant:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
+            <li><span class="li-normal">auto-attendant</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_autoattendant_keyaction:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
+            <li><span class="li-normal">auto-attendant</span></li>
+            <li><span class="li-normal">key-action</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_extensionringgroup:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
+            <li><span class="li-normal">extension-ring-group</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_extensionuser:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
+            <li><span class="li-normal">extension-user</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_routerstatic:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
+            <li><span class="li-normal">router-static</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_soundfile:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
+            <li><span class="li-normal">sound-file</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_systeminterface:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
+            <li><span class="li-normal">system-interface</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_trunksippeer:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
+            <li><span class="li-normal">trunk-sip-peer</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_promptlanguage:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">prompt-language</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_voiceprofile:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+            <li><span class="li-normal">voice-profile</span></li>
         </ul>
         <li><span class="li-normal">params for voip_profile:</span></li>
         <ul class="ul-self">
@@ -8531,6 +8921,21 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_application_categories.html#parameters">fmgd_application_categories</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for application_classification:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_application_classification.html#parameters">fmgd_application_classification</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for application_classificationrule:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_application_classificationrule.html#parameters">fmgd_application_classificationrule</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for application_classificationscope:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_application_classificationscope.html#parameters">fmgd_application_classificationscope</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for application_custom:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
@@ -9516,6 +9921,11 @@ Parameters
             <li><span class="li-normal">required primary key: <b>name</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_gtp_rattimeoutprofile.html#parameters">fmgd_gtp_rattimeoutprofile</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for guinotifications_eventalerts:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_guinotifications_eventalerts.html#parameters">fmgd_guinotifications_eventalerts</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for icap_localserver_icapservice:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>name</b> </span></li>
@@ -9636,10 +10046,20 @@ Parameters
             <li><span class="li-normal">required primary key: <b>name</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_customformat_logtemplates.html#parameters">fmgd_log_customformat_logtemplates</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for log_disk_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_disk_filter_excludelist.html#parameters">fmgd_log_disk_filter_excludelist</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for log_disk_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_disk_filter_freestyle.html#parameters">fmgd_log_disk_filter_freestyle</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for log_fortianalyzer2_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortianalyzer2_filter_excludelist.html#parameters">fmgd_log_fortianalyzer2_filter_excludelist</a> </span></li>
         </ul>
         <li><span class="li-normal">params for log_fortianalyzer2_filter_freestyle:</span></li>
         <ul class="ul-self">
@@ -9651,6 +10071,11 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortianalyzer2_overridefilter_freestyle.html#parameters">fmgd_log_fortianalyzer2_overridefilter_freestyle</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for log_fortianalyzer3_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortianalyzer3_filter_excludelist.html#parameters">fmgd_log_fortianalyzer3_filter_excludelist</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for log_fortianalyzer3_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
@@ -9661,10 +10086,20 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortianalyzer3_overridefilter_freestyle.html#parameters">fmgd_log_fortianalyzer3_overridefilter_freestyle</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for log_fortianalyzer_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortianalyzer_filter_excludelist.html#parameters">fmgd_log_fortianalyzer_filter_excludelist</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for log_fortianalyzer_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortianalyzer_filter_freestyle.html#parameters">fmgd_log_fortianalyzer_filter_freestyle</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for log_fortianalyzer_overridefilter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortianalyzer_overridefilter_excludelist.html#parameters">fmgd_log_fortianalyzer_overridefilter_excludelist</a> </span></li>
         </ul>
         <li><span class="li-normal">params for log_fortianalyzer_overridefilter_freestyle:</span></li>
         <ul class="ul-self">
@@ -9681,25 +10116,50 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortianalyzercloud_overridefilter_freestyle.html#parameters">fmgd_log_fortianalyzercloud_overridefilter_freestyle</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for log_fortiguard_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortiguard_filter_excludelist.html#parameters">fmgd_log_fortiguard_filter_excludelist</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for log_fortiguard_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortiguard_filter_freestyle.html#parameters">fmgd_log_fortiguard_filter_freestyle</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for log_fortiguard_overridefilter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortiguard_overridefilter_excludelist.html#parameters">fmgd_log_fortiguard_overridefilter_excludelist</a> </span></li>
         </ul>
         <li><span class="li-normal">params for log_fortiguard_overridefilter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_fortiguard_overridefilter_freestyle.html#parameters">fmgd_log_fortiguard_overridefilter_freestyle</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for log_memory_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_memory_filter_excludelist.html#parameters">fmgd_log_memory_filter_excludelist</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for log_memory_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_memory_filter_freestyle.html#parameters">fmgd_log_memory_filter_freestyle</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for log_nulldevice_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_nulldevice_filter_excludelist.html#parameters">fmgd_log_nulldevice_filter_excludelist</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for log_nulldevice_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_nulldevice_filter_freestyle.html#parameters">fmgd_log_nulldevice_filter_freestyle</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for log_syslogd2_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd2_filter_excludelist.html#parameters">fmgd_log_syslogd2_filter_excludelist</a> </span></li>
         </ul>
         <li><span class="li-normal">params for log_syslogd2_filter_freestyle:</span></li>
         <ul class="ul-self">
@@ -9731,6 +10191,11 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd2_setting_logtemplates.html#parameters">fmgd_log_syslogd2_setting_logtemplates</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for log_syslogd3_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd3_filter_excludelist.html#parameters">fmgd_log_syslogd3_filter_excludelist</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for log_syslogd3_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
@@ -9760,6 +10225,11 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd3_setting_logtemplates.html#parameters">fmgd_log_syslogd3_setting_logtemplates</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for log_syslogd4_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd4_filter_excludelist.html#parameters">fmgd_log_syslogd4_filter_excludelist</a> </span></li>
         </ul>
         <li><span class="li-normal">params for log_syslogd4_filter_freestyle:</span></li>
         <ul class="ul-self">
@@ -9791,10 +10261,20 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd4_setting_logtemplates.html#parameters">fmgd_log_syslogd4_setting_logtemplates</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for log_syslogd_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd_filter_excludelist.html#parameters">fmgd_log_syslogd_filter_excludelist</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for log_syslogd_filter_freestyle:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd_filter_freestyle.html#parameters">fmgd_log_syslogd_filter_freestyle</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for log_syslogd_overridefilter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_syslogd_overridefilter_excludelist.html#parameters">fmgd_log_syslogd_overridefilter_excludelist</a> </span></li>
         </ul>
         <li><span class="li-normal">params for log_syslogd_overridefilter_freestyle:</span></li>
         <ul class="ul-self">
@@ -9835,6 +10315,11 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_threatweight_web.html#parameters">fmgd_log_threatweight_web</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for log_webtrends_filter_excludelist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_log_webtrends_filter_excludelist.html#parameters">fmgd_log_webtrends_filter_excludelist</a> </span></li>
         </ul>
         <li><span class="li-normal">params for log_webtrends_filter_freestyle:</span></li>
         <ul class="ul-self">
@@ -10026,6 +10511,11 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_router_bgp_network6.html#parameters">fmgd_router_bgp_network6</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for router_bgp_rpkiserver:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_router_bgp_rpkiserver.html#parameters">fmgd_router_bgp_rpkiserver</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for router_communitylist:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>name</b> </span></li>
@@ -10085,6 +10575,16 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_router_keychain_key.html#parameters">fmgd_router_keychain_key</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for router_largecommunitylist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_router_largecommunitylist.html#parameters">fmgd_router_largecommunitylist</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for router_largecommunitylist_rule:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_router_largecommunitylist_rule.html#parameters">fmgd_router_largecommunitylist_rule</a> </span></li>
         </ul>
         <li><span class="li-normal">params for router_multicast6_interface:</span></li>
         <ul class="ul-self">
@@ -10370,6 +10870,11 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>seq_num</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_router_static6.html#parameters">fmgd_router_static6</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for router_vrf:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_router_vrf.html#parameters">fmgd_router_vrf</a> </span></li>
         </ul>
         <li><span class="li-normal">params for sctpfilter_profile:</span></li>
         <ul class="ul-self">
@@ -10801,6 +11306,16 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_affinitypacketredistribution.html#parameters">fmgd_system_affinitypacketredistribution</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for system_alarm_groups:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_alarm_groups.html#parameters">fmgd_system_alarm_groups</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for system_alarm_groups_fwpolicyviolations:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_alarm_groups_fwpolicyviolations.html#parameters">fmgd_system_alarm_groups_fwpolicyviolations</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for system_alias:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>name</b> </span></li>
@@ -10920,6 +11435,26 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>name</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_customlanguage.html#parameters">fmgd_system_customlanguage</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicemonitormaclist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_devicemonitormaclist.html#parameters">fmgd_system_devicemonitormaclist</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicemonitormaclist_entries:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_devicemonitormaclist_entries.html#parameters">fmgd_system_devicemonitormaclist_entries</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicestatusmonitor:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_devicestatusmonitor.html#parameters">fmgd_system_devicestatusmonitor</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicestatusmonitor_filters:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_devicestatusmonitor_filters.html#parameters">fmgd_system_devicestatusmonitor_filters</a> </span></li>
         </ul>
         <li><span class="li-normal">params for system_deviceupgradeexemptions:</span></li>
         <ul class="ul-self">
@@ -11136,10 +11671,25 @@ Parameters
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_interface_wifinetworks.html#parameters">fmgd_system_interface_wifinetworks</a> </span></li>
         </ul>
+        <li><span class="li-normal">params for system_ipam_pool:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_ipam_pool.html#parameters">fmgd_system_ipam_pool</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for system_ipam_pool6:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_ipam_pool6.html#parameters">fmgd_system_ipam_pool6</a> </span></li>
+        </ul>
         <li><span class="li-normal">params for system_ipam_pools:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>name</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_ipam_pools.html#parameters">fmgd_system_ipam_pools</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for system_ipam_rule:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_ipam_rule.html#parameters">fmgd_system_ipam_rule</a> </span></li>
         </ul>
         <li><span class="li-normal">params for system_ipam_rules:</span></li>
         <ul class="ul-self">
@@ -11185,6 +11735,11 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_linkmonitor_serverlist.html#parameters">fmgd_system_linkmonitor_serverlist</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for system_linksyncgroup:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_system_linksyncgroup.html#parameters">fmgd_system_linksyncgroup</a> </span></li>
         </ul>
         <li><span class="li-normal">params for system_lldp_networkpolicy:</span></li>
         <ul class="ul-self">
@@ -11790,6 +12345,56 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">required primary key: <b>id</b> </span></li>
             <li><span class="li-normal">optional params list: <a href="docgen/fmgd_virtualpatch_profile_exemption.html#parameters">fmgd_virtualpatch_profile_exemption</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_autoattendant:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_managedvoice_autoattendant.html#parameters">fmgd_voicecontroller_managedvoice_autoattendant</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_autoattendant_keyaction:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_managedvoice_autoattendant_keyaction.html#parameters">fmgd_voicecontroller_managedvoice_autoattendant_keyaction</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_extensionringgroup:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_managedvoice_extensionringgroup.html#parameters">fmgd_voicecontroller_managedvoice_extensionringgroup</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_extensionuser:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_managedvoice_extensionuser.html#parameters">fmgd_voicecontroller_managedvoice_extensionuser</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_routerstatic:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>id</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_managedvoice_routerstatic.html#parameters">fmgd_voicecontroller_managedvoice_routerstatic</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_soundfile:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_managedvoice_soundfile.html#parameters">fmgd_voicecontroller_managedvoice_soundfile</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_systeminterface:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_managedvoice_systeminterface.html#parameters">fmgd_voicecontroller_managedvoice_systeminterface</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice_trunksippeer:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_managedvoice_trunksippeer.html#parameters">fmgd_voicecontroller_managedvoice_trunksippeer</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_promptlanguage:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_promptlanguage.html#parameters">fmgd_voicecontroller_promptlanguage</a> </span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_voiceprofile:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">required primary key: <b>name</b> </span></li>
+            <li><span class="li-normal">optional params list: <a href="docgen/fmgd_voicecontroller_voiceprofile.html#parameters">fmgd_voicecontroller_voiceprofile</a> </span></li>
         </ul>
         <li><span class="li-normal">params for voip_profile:</span></li>
         <ul class="ul-self">

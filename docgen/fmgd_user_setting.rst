@@ -219,6 +219,30 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.3 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">auth_src_mac_dhcp_leasequery</span> <b>(Alias name: auth-src-mac-dhcp-leasequery)</b>  Enable/disable source mac retrieval through dhcp lease query, which works together with dhcp proxy/server (default = disable). <span class="li-normal">type: str</span> <span class="li-normal">choices: [external, internal, disable]</span>
+ <a id='label54' href="javascript:ContentClick('label55', 'label54');" onmouseover="ContentPreview('label55');" onmouseout="ContentUnpreview('label55');" title="click to collapse or expand..."> more... </a>
+ <div id="label55" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">captive_portal_api_port</span> <b>(Alias name: captive-portal-api-port)</b>  Captive portal api listening port. <span class="li-normal">type: int</span>
+ <a id='label56' href="javascript:ContentClick('label57', 'label56');" onmouseover="ContentPreview('label57');" onmouseout="ContentUnpreview('label57');" title="click to collapse or expand..."> more... </a>
+ <div id="label57" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">captive_portal_api_session_extension</span> <b>(Alias name: captive-portal-api-session-extension)</b>  Enable/disable logon session extension on demand (default = disable). <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label58' href="javascript:ContentClick('label59', 'label58');" onmouseover="ContentPreview('label59');" onmouseout="ContentUnpreview('label59');" title="click to collapse or expand..."> more... </a>
+ <div id="label59" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">captive_portal_api_venue_info_url</span> <b>(Alias name: captive-portal-api-venue-info-url)</b>  Captive portal api venue info url. <span class="li-normal">type: str</span>
+ <a id='label60' href="javascript:ContentClick('label61', 'label60');" onmouseover="ContentPreview('label61');" onmouseout="ContentUnpreview('label61');" title="click to collapse or expand..."> more... </a>
+ <div id="label61" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -275,6 +299,10 @@ Examples
             # radius_ses_timeout_act: <value in [hard-timeout, ignore-timeout]>
             # cors: <value in [disable, enable]>
             # cors_allowed_origins: <list or string>
+            # auth_src_mac_dhcp_leasequery: <value in [external, internal, disable]>
+            # captive_portal_api_port: <integer>
+            # captive_portal_api_session_extension: <value in [disable, enable]>
+            # captive_portal_api_venue_info_url: <string>
 
 
 Return Values

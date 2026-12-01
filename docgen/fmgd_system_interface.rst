@@ -85,7 +85,7 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">allowaccess</span> Permitted types of management access to this interface. <span class="li-normal">type: list</span> <span class="li-normal">choices: [https, ping, ssh, snmp, http, telnet, fgfm, auto-ipsec, radius-acct, probe-response, capwap, dnp, ftm, fabric, speed-test, icond, scim, mqtt]</span>
+ <li><span class="li-head">allowaccess</span> Permitted types of management access to this interface. <span class="li-normal">type: list</span> <span class="li-normal">choices: [https, ping, ssh, snmp, http, telnet, fgfm, auto-ipsec, radius-acct, probe-response, capwap, dnp, ftm, fabric, speed-test, icond, scim, mqtt, cwmp]</span>
  <a id='label10' href="javascript:ContentClick('label11', 'label10');" onmouseover="ContentPreview('label11');" onmouseout="ContentUnpreview('label11');" title="click to collapse or expand..."> more... </a>
  <div id="label11" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
@@ -1571,7 +1571,7 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">mediatype</span> Select sfp media interface type <span class="li-normal">type: str</span> <span class="li-normal">choices: [serdes-sfp, sgmii-sfp, cfp2-sr10, cfp2-lr4, serdes-copper-sfp, sr, cr, lr, qsfp28-sr4, qsfp28-lr4, qsfp28-cr4, sr4, cr4, lr4, none, gmii, sgmii, sr2, lr2, cr2, sr8, lr8, cr8, dr, sr-lr, kr]</span>
+ <li><span class="li-head">mediatype</span> Select sfp media interface type <span class="li-normal">type: str</span> <span class="li-normal">choices: [serdes-sfp, sgmii-sfp, cfp2-sr10, cfp2-lr4, serdes-copper-sfp, sr, cr, lr, qsfp28-sr4, qsfp28-lr4, qsfp28-cr4, sr4, cr4, lr4, none, gmii, sgmii, sr2, lr2, cr2, sr8, lr8, cr8, dr, sr-lr, kr, caui4, sr4-long-dac]</span>
  <a id='label496' href="javascript:ContentClick('label497', 'label496');" onmouseover="ContentPreview('label497');" onmouseout="ContentUnpreview('label497');" title="click to collapse or expand..."> more... </a>
  <div id="label497" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
@@ -1646,19 +1646,19 @@ Parameters
  <li><span class="li-head">filter_dstip6</span> <b>(Alias name: filter-dstip6)</b>  Destinatin ip and mask of mirroring filter. <span class="li-normal">type: list</span>
  <a id='label520' href="javascript:ContentClick('label521', 'label520');" onmouseover="ContentPreview('label521');" onmouseout="ContentUnpreview('label521');" title="click to collapse or expand..."> more... </a>
  <div id="label521" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code>, <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
  </div>
  </li>
  <li><span class="li-head">filter_ethtype</span> <b>(Alias name: filter-ethtype)</b>  Ethtype of mirroring filter. <span class="li-normal">type: int</span>
  <a id='label522' href="javascript:ContentClick('label523', 'label522');" onmouseover="ContentPreview('label523');" onmouseout="ContentUnpreview('label523');" title="click to collapse or expand..."> more... </a>
  <div id="label523" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code>, <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
  </div>
  </li>
  <li><span class="li-head">filter_srcip6</span> <b>(Alias name: filter-srcip6)</b>  Source ip and mask of mirroring filter. <span class="li-normal">type: list</span>
  <a id='label524' href="javascript:ContentClick('label525', 'label524');" onmouseover="ContentPreview('label525');" onmouseout="ContentUnpreview('label525');" title="click to collapse or expand..."> more... </a>
  <div id="label525" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code>, <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
  </div>
  </li>
  </ul>
@@ -1969,7 +1969,7 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  <ul class="ul-self">
- <li><span class="li-head">allowaccess</span> Management access settings for the secondary ip address. <span class="li-normal">type: list</span> <span class="li-normal">choices: [https, ping, ssh, snmp, http, telnet, fgfm, auto-ipsec, radius-acct, probe-response, capwap, dnp, ftm, fabric, speed-test, icond, scim, mqtt]</span>
+ <li><span class="li-head">allowaccess</span> Management access settings for the secondary ip address. <span class="li-normal">type: list</span> <span class="li-normal">choices: [https, ping, ssh, snmp, http, telnet, fgfm, auto-ipsec, radius-acct, probe-response, capwap, dnp, ftm, fabric, speed-test, icond, scim, mqtt, cwmp]</span>
  <a id='label628' href="javascript:ContentClick('label629', 'label628');" onmouseover="ContentPreview('label629');" onmouseout="ContentUnpreview('label629');" title="click to collapse or expand..."> more... </a>
  <div id="label629" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
@@ -3031,6 +3031,24 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">captive_portal_api_server</span> <b>(Alias name: captive-portal-api-server)</b>  Enable/disable captive portal api server. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label978' href="javascript:ContentClick('label979', 'label978');" onmouseover="ContentPreview('label979');" onmouseout="ContentUnpreview('label979');" title="click to collapse or expand..."> more... </a>
+ <div id="label979" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">remote_management_ip</span> <b>(Alias name: remote-management-ip)</b>  High availability in-band remote management ip address of this interface. <span class="li-normal">type: list</span>
+ <a id='label980' href="javascript:ContentClick('label981', 'label980');" onmouseover="ContentPreview('label981');" onmouseout="ContentUnpreview('label981');" title="click to collapse or expand..."> more... </a>
+ <div id="label981" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">stp_root_guard</span> <b>(Alias name: stp-root-guard)</b>  Enable/disable stp root guard. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label982' href="javascript:ContentClick('label983', 'label982');" onmouseover="ContentPreview('label983');" onmouseout="ContentUnpreview('label983');" title="click to collapse or expand..."> more... </a>
+ <div id="label983" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -3068,7 +3086,7 @@ Examples
             # alias: <string>
             # allowaccess: ["https", "ping", "ssh", "snmp", "http", "telnet", "fgfm", "auto-ipsec",
             #               "radius-acct", "probe-response", "capwap", "dnp", "ftm", "fabric",
-            #               "speed-test", "icond", "scim", "mqtt"]
+            #               "speed-test", "icond", "scim", "mqtt", "cwmp"]
             # annex: <value in [a, b, j, ...]>
             # ap_discover: <value in [disable, enable]>
             # arpforward: <value in [disable, enable]>
@@ -3379,7 +3397,7 @@ Examples
             # secondaryip:
             #   - allowaccess: ["https", "ping", "ssh", "snmp", "http", "telnet", "fgfm",
             #                   "auto-ipsec", "radius-acct", "probe-response", "capwap", "dnp",
-            #                   "ftm", "fabric", "speed-test", "icond", "scim", "mqtt"]
+            #                   "ftm", "fabric", "speed-test", "icond", "scim", "mqtt", "cwmp"]
             #     id: <integer>
             #     ip: <list or string>
             #     secip_relay_ip: <string>
@@ -3554,6 +3572,9 @@ Examples
             # outbandwidth_source: <value in [default, measured]>
             # switch_controller_fortilink_settings: <list or string>
             # tx_queue_len: <integer>
+            # captive_portal_api_server: <value in [disable, enable]>
+            # remote_management_ip: <list or string>
+            # stp_root_guard: <value in [disable, enable]>
 
 
 Return Values

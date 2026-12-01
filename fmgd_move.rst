@@ -55,13 +55,14 @@ Parameters
     </h2>
     <div class="content">
     <ul class="ul-self">
+        <li><span class="li-required">application_classificationrule</span> - available versions:
+          <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">application_list_defaultnetworkservices</span> - available versions:
-          <span class="li-normal">v7.4.8->v7.4.11</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">application_list_entries</span> - available versions:
-          <span class="li-normal">v7.4.8->v7.4.11</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">application_unsanctionedapps</span> - available versions:
           <span class="li-normal">v8.0.0->latest</span>
@@ -86,28 +87,23 @@ Parameters
           <span class="li-normal">v7.6.4->latest</span>
         </li>
         <li><span class="li-required">dlp_dictionary_entries</span> - available versions:
-          <span class="li-normal">v7.4.8->v7.4.11</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">dlp_exactdatamatch_columns</span> - available versions:
-          <span class="li-normal">v7.4.3->v7.4.6</span>,
-          <span class="li-normal">v7.4.8->v7.6.2</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">dlp_filepattern_entries</span> - available versions:
           <span class="li-normal">v7.4.8->v7.4.11</span>,
           <span class="li-normal">v7.6.4->latest</span>
         </li>
         <li><span class="li-required">dlp_label_entries</span> - available versions:
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">dlp_profile_rule</span> - available versions:
-          <span class="li-normal">v7.4.8->v7.4.11</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">dlp_sensor_entries</span> - available versions:
-          <span class="li-normal">v7.4.8->v7.4.11</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">dnsfilter_domainfilter_entries</span> - available versions:
           <span class="li-normal">v7.4.8->v7.4.11</span>,
@@ -130,8 +126,7 @@ Parameters
           <span class="li-normal">v7.6.4->latest</span>
         </li>
         <li><span class="li-required">filefilter_profile_rules</span> - available versions:
-          <span class="li-normal">v7.4.8->v7.4.11</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">firewall_accessproxy</span> - available versions:
           <span class="li-normal">v7.4.8->v7.4.11</span>,
@@ -246,8 +241,7 @@ Parameters
           <span class="li-normal">v7.6.4->latest</span>
         </li>
         <li><span class="li-required">ips_sensor_entries</span> - available versions:
-          <span class="li-normal">v7.4.8->v7.4.11</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">isolator_profile_entries</span> - available versions:
           <span class="li-normal">v7.4.8->v7.4.11</span>,
@@ -299,15 +293,31 @@ Parameters
           <span class="li-normal">v7.2.6->v7.2.12</span>,
           <span class="li-normal">v7.4.3->latest</span>
         </li>
+        <li><span class="li-required">system_devicemonitormaclist</span> - available versions:
+          <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">system_devicemonitormaclist_entries</span> - available versions:
+          <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">system_devicestatusmonitor</span> - available versions:
+          <span class="li-normal">v8.0.1->latest</span>
+        </li>
+        <li><span class="li-required">system_devicestatusmonitor_filters</span> - available versions:
+          <span class="li-normal">v8.0.1->latest</span>
+        </li>
         <li><span class="li-required">system_dhcp_template_iprange</span> - available versions:
           <span class="li-normal">v8.0.0->latest</span>
         </li>
         <li><span class="li-required">system_externalresource</span> - available versions:
           <span class="li-normal">v7.4.8->v7.4.11</span>,
-          <span class="li-normal">v7.6.4->latest</span>
+          <span class="li-normal">v7.6.4->v7.6.7</span>,
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">system_healthcheckfortiguard</span> - available versions:
           <span class="li-normal">v7.6.2->latest</span>
+        </li>
+        <li><span class="li-required">system_ipam_rule</span> - available versions:
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">system_ipam_rules</span> - available versions:
           <span class="li-normal">v7.2.6->v7.2.12</span>,
@@ -372,6 +382,9 @@ Parameters
         <li><span class="li-required">videofilter_profile_fortiguardcategory_filters</span> - available versions:
           <span class="li-normal">v7.4.8->v7.4.11</span>,
           <span class="li-normal">v7.6.4->latest</span>
+        </li>
+        <li><span class="li-required">voicecontroller_managedvoice</span> - available versions:
+          <span class="li-normal">v8.0.1->latest</span>
         </li>
         <li><span class="li-required">vpn_ipsec_fec_mappings</span> - available versions:
           <span class="li-normal">v7.4.8->v7.4.11</span>,
@@ -474,6 +487,12 @@ Parameters
     </h2>
     <div class="content">
     <ul class="ul-self">
+        <li><span class="li-normal">params for application_classificationrule:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">classification-rule</span></li>
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">vdom</span></li>
+        </ul>
         <li><span class="li-normal">params for application_list_defaultnetworkservices:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">default-network-services</span></li>
@@ -868,6 +887,32 @@ Parameters
             <li><span class="li-normal">automation-stitch</span></li>
             <li><span class="li-normal">device</span></li>
         </ul>
+        <li><span class="li-normal">params for system_devicemonitormaclist:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">device-monitor-maclist</span></li>
+            <li><span class="li-normal">vdom</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicemonitormaclist_entries:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">device-monitor-maclist</span></li>
+            <li><span class="li-normal">entries</span></li>
+            <li><span class="li-normal">vdom</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicestatusmonitor:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">device-status-monitor</span></li>
+            <li><span class="li-normal">vdom</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_devicestatusmonitor_filters:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">device-status-monitor</span></li>
+            <li><span class="li-normal">filters</span></li>
+            <li><span class="li-normal">vdom</span></li>
+        </ul>
         <li><span class="li-normal">params for system_dhcp_template_iprange:</span></li>
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
@@ -884,6 +929,11 @@ Parameters
         <ul class="ul-self">
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">health-check-fortiguard</span></li>
+        </ul>
+        <li><span class="li-normal">params for system_ipam_rule:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">rule</span></li>
         </ul>
         <li><span class="li-normal">params for system_ipam_rules:</span></li>
         <ul class="ul-self">
@@ -982,6 +1032,12 @@ Parameters
             <li><span class="li-normal">device</span></li>
             <li><span class="li-normal">filters</span></li>
             <li><span class="li-normal">profile</span></li>
+            <li><span class="li-normal">vdom</span></li>
+        </ul>
+        <li><span class="li-normal">params for voicecontroller_managedvoice:</span></li>
+        <ul class="ul-self">
+            <li><span class="li-normal">device</span></li>
+            <li><span class="li-normal">managed-voice</span></li>
             <li><span class="li-normal">vdom</span></li>
         </ul>
         <li><span class="li-normal">params for vpn_ipsec_fec_mappings:</span></li>

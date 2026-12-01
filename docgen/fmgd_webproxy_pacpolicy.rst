@@ -4,8 +4,8 @@
 
 .. _fmgd_webproxy_pacpolicy:
 
-fmgd_webproxy_pacpolicy -- Device vdom web proxy pac policy.
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+fmgd_webproxy_pacpolicy -- Support optional install-on device/vdom scope member.
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. versionadded:: 1.1.0
 
@@ -54,7 +54,7 @@ Parameters
  <li><span class="li-head">workspace_locking_timeout</span> - The maximum time in seconds to wait for other users to release workspace lock. <span class="li-normal">type: integer</span> <span class="li-required">required: false</span>  <span class="li-normal">default: 300</span> </li>
  <li><span class="li-head">device</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
  <li><span class="li-head">vdom</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
- <li><span class="li-head">webproxy_pacpolicy</span> - Device vdom web proxy pac policy <span class="li-normal">type: dict</span></li>
+ <li><span class="li-head">webproxy_pacpolicy</span> - Support optional install-on device/vdom scope member. <span class="li-normal">type: dict</span></li>
  <ul class="ul-self">
  <li><span class="li-head">comments</span> Optional comments. <span class="li-normal">type: str</span>
  <a id='label0' href="javascript:ContentClick('label1', 'label0');" onmouseover="ContentPreview('label1');" onmouseout="ContentUnpreview('label1');" title="click to collapse or expand..."> more... </a>
@@ -127,7 +127,7 @@ Examples
     connection: httpapi
     gather_facts: false
     tasks:
-      - name: Device vdom web proxy pac policy
+      - name: Support optional install-on device/vdom scope member.
         fortinet.fmgdevice.fmgd_webproxy_pacpolicy:
           # workspace_locking_adom: <global or your adom name>
           device: <your own value>

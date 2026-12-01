@@ -270,6 +270,12 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">login_passwd_on_deauth</span> <b>(Alias name: login-passwd-on-deauth)</b>  Configure the action for the managed fortiaps login password upon deauthorization (default = no-op). <span class="li-normal">type: str</span> <span class="li-normal">choices: [reset, no-op]</span>
+ <a id='label72' href="javascript:ContentClick('label73', 'label72');" onmouseover="ContentPreview('label73');" onmouseout="ContentUnpreview('label73');" title="click to collapse or expand..."> more... </a>
+ <div id="label73" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -336,6 +342,7 @@ Examples
             # max_sta_offline_ip2mac: <integer>
             # discovery_mc_addr6: <string>
             # max_vap_per_radio: <value in [8, 16]>
+            # login_passwd_on_deauth: <value in [reset, no-op]>
 
 
 Return Values

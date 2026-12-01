@@ -1,6 +1,22 @@
 Release Notes
 ==============================
 
+Release Galaxy 1.3.0
+~~~~~~~~~~~~~~~~~~~~
+
+Release Summary
+---------------
+
+Release fortinet.fmgdevice 1.3.0 on November 25, 2026.
+
+Minor Changes
+-------------
+
+- Added 74 new modules.
+- Added support for FortiManager schemas 8.0.1 and 8.0.2.
+
+|
+
 Release Galaxy 1.2.0
 ~~~~~~~~~~~~~~~~~~~~
 

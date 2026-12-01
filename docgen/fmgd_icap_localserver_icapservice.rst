@@ -4,8 +4,8 @@
 
 .. _fmgd_icap_localserver_icapservice:
 
-fmgd_icap_localserver_icapservice -- Device vdom icap local server icap service.
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+fmgd_icap_localserver_icapservice -- Set up services for local ICAP server.
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. versionadded:: 1.1.0
 
@@ -55,7 +55,7 @@ Parameters
  <li><span class="li-head">device</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
  <li><span class="li-head">vdom</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
  <li><span class="li-head">local_server</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
- <li><span class="li-head">icap_localserver_icapservice</span> - Device vdom icap local server icap service <span class="li-normal">type: dict</span></li>
+ <li><span class="li-head">icap_localserver_icapservice</span> - Set up services for local ICAP server. <span class="li-normal">type: dict</span></li>
  <ul class="ul-self">
  <li><span class="li-head">av_profile</span> <b>(Alias name: av-profile)</b>  Name of an existing antivirus profile. <span class="li-normal">type: list</span>
  <a id='label0' href="javascript:ContentClick('label1', 'label0');" onmouseover="ContentPreview('label1');" onmouseout="ContentUnpreview('label1');" title="click to collapse or expand..."> more... </a>
@@ -134,7 +134,7 @@ Examples
     connection: httpapi
     gather_facts: false
     tasks:
-      - name: Device vdom icap local server icap service
+      - name: Set up services for local ICAP server.
         fortinet.fmgdevice.fmgd_icap_localserver_icapservice:
           # workspace_locking_adom: <global or your adom name>
           device: <your own value>

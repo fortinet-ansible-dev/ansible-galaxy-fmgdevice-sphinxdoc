@@ -223,7 +223,7 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">uploadtype</span> Types of log files to upload. <span class="li-normal">type: list</span> <span class="li-normal">choices: [traffic, event, virus, webfilter, attack, spamfilter, voip, dlp, app-ctrl, netscan, dlp-archive, IPS, anomaly, waf, gtp, dns, emailfilter, ssh, ssl, cifs, file-filter, icap, ztna, http, virtual-patch, debug]</span>
+ <li><span class="li-head">uploadtype</span> Types of log files to upload. <span class="li-normal">type: list</span> <span class="li-normal">choices: [traffic, event, virus, webfilter, attack, spamfilter, voip, dlp, app-ctrl, netscan, dlp-archive, IPS, anomaly, waf, gtp, dns, emailfilter, ssh, ssl, cifs, file-filter, icap, ztna, http, virtual-patch, debug, forti-switch, casb, llm]</span>
  <a id='label56' href="javascript:ContentClick('label57', 'label56');" onmouseover="ContentPreview('label57');" onmouseout="ContentUnpreview('label57');" title="click to collapse or expand..."> more... </a>
  <div id="label57" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
@@ -308,7 +308,7 @@ Examples
             # uploadtype: ["traffic", "event", "virus", "webfilter", "attack", "spamfilter", "voip",
             #              "dlp", "app-ctrl", "netscan", "dlp-archive", "IPS", "anomaly", "waf",
             #              "gtp", "dns", "emailfilter", "ssh", "ssl", "cifs", "file-filter", "icap",
-            #              "ztna", "http", "virtual-patch", "debug"]
+            #              "ztna", "http", "virtual-patch", "debug", "forti-switch", "casb", "llm"]
             # uploaduser: <string>
             # vrf_select: <integer>
             # upload_file_format: <value in [default, lz4]>

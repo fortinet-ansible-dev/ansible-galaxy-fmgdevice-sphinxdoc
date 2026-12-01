@@ -157,6 +157,18 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.2 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">cert_verify</span> <b>(Alias name: cert-verify)</b>  Enable/disable server certificate verification for dns over tls/https. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label34' href="javascript:ContentClick('label35', 'label34');" onmouseover="ContentPreview('label35');" onmouseout="ContentUnpreview('label35');" title="click to collapse or expand..."> more... </a>
+ <div id="label35" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">ocsp_stapling_request</span> <b>(Alias name: ocsp-stapling-request)</b>  Enable/disable ocsp stapling request in dot/doh tls handshake. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label36' href="javascript:ContentClick('label37', 'label36');" onmouseover="ContentPreview('label37');" onmouseout="ContentUnpreview('label37');" title="click to collapse or expand..."> more... </a>
+ <div id="label37" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -203,6 +215,8 @@ Examples
             # dns_over_tls: <value in [disable, enable, enforce]>
             # source_ip_interface: <list or string>
             # vrf_select: <integer>
+            # cert_verify: <value in [disable, enable]>
+            # ocsp_stapling_request: <value in [disable, enable]>
 
 
 Return Values

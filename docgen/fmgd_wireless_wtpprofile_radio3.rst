@@ -464,7 +464,7 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">sam_server_type</span> <b>(Alias name: sam-server-type)</b>  Select sam server type (default = ip). <span class="li-normal">type: str</span> <span class="li-normal">choices: [ip, fqdn]</span>
+ <li><span class="li-head">sam_server_type</span> <b>(Alias name: sam-server-type)</b>  Select sam server type (default = ip). <span class="li-normal">type: str</span> <span class="li-normal">choices: [ip, fqdn, ipv6]</span>
  <a id='label136' href="javascript:ContentClick('label137', 'label136');" onmouseover="ContentPreview('label137');" onmouseout="ContentUnpreview('label137');" title="click to collapse or expand..."> more... </a>
  <div id="label137" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
@@ -674,6 +674,12 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">sam_server_ip6</span> <b>(Alias name: sam-server-ip6)</b>  Sam test server ipv6 address. <span class="li-normal">type: str</span>
+ <a id='label206' href="javascript:ContentClick('label207', 'label206');" onmouseover="ContentPreview('label207');" onmouseout="ContentUnpreview('label207');" title="click to collapse or expand..."> more... </a>
+ <div id="label207" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -779,7 +785,7 @@ Examples
             # sam_security_type: <value in [open, wpa-personal, wpa-enterprise, ...]>
             # sam_server_fqdn: <string>
             # sam_server_ip: <string>
-            # sam_server_type: <value in [ip, fqdn]>
+            # sam_server_type: <value in [ip, fqdn, ipv6]>
             # sam_ssid: <string>
             # sam_test: <value in [ping, iperf]>
             # sam_username: <string>
@@ -814,6 +820,7 @@ Examples
             # vap15: <string>
             # vap16: <string>
             # vap9: <string>
+            # sam_server_ip6: <string>
 
 
 Return Values

@@ -97,6 +97,12 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">incoming_ip</span> <b>(Alias name: incoming-ip)</b>  Restrict connector edge to accept sessions from this ip address. <span class="li-normal">type: str</span>
+ <a id='label14' href="javascript:ContentClick('label15', 'label14');" onmouseover="ContentPreview('label15');" onmouseout="ContentUnpreview('label15');" title="click to collapse or expand..."> more... </a>
+ <div id="label15" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -133,6 +139,7 @@ Examples
             # ssl_min_version: <value in [tls-1.1, tls-1.2, tls-1.3]>
             # status: <value in [disable, enable]>
             # trusted_client_ca: <list or string>
+            # incoming_ip: <string>
 
 
 Return Values

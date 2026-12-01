@@ -73,7 +73,7 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  <ul class="ul-self">
- <li><span class="li-head">category</span> Log category. <span class="li-normal">type: str</span> <span class="li-normal">choices: [traffic, event, virus, webfilter, attack, spam, voip, dlp, app-ctrl, anomaly, waf, gtp, dns, ssh, ssl, file-filter, icap, virtual-patch, debug]</span>
+ <li><span class="li-head">category</span> Log category. <span class="li-normal">type: str</span> <span class="li-normal">choices: [traffic, event, virus, webfilter, attack, spam, voip, dlp, app-ctrl, anomaly, waf, gtp, dns, ssh, ssl, file-filter, icap, virtual-patch, debug, llm, sctp-filter, forti-switch, casb]</span>
  <a id='label6' href="javascript:ContentClick('label7', 'label6');" onmouseover="ContentPreview('label7');" onmouseout="ContentUnpreview('label7');" title="click to collapse or expand..."> more... </a>
  <div id="label7" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>

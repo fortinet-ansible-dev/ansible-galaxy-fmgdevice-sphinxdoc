@@ -1329,13 +1329,13 @@ Parameters
  <li><span class="li-head">multipath</span> Configure the number of additional security associations (sas) on a phase1 interface for each phase2 interface (0 - 31, default = 0). <span class="li-normal">type: int</span>
  <a id='label422' href="javascript:ContentClick('label423', 'label422');" onmouseover="ContentPreview('label423');" onmouseout="ContentUnpreview('label423');" title="click to collapse or expand..."> more... </a>
  <div id="label423" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code>, <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
  </div>
  </li>
  <li><span class="li-head">ztna_cert_scim_authorization</span> <b>(Alias name: ztna-cert-scim-authorization)</b>  Enable/disable scim authorization based on the ztna peer certificate identity. <span class="li-normal">type: str</span> <span class="li-normal">choices: [user-name, display-name, external-id, email, disable]</span>
  <a id='label424' href="javascript:ContentClick('label425', 'label424');" onmouseover="ContentPreview('label425');" onmouseout="ContentUnpreview('label425');" title="click to collapse or expand..."> more... </a>
  <div id="label425" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code>, <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
  </div>
  </li>
  <li><span class="li-head">fec_separate_redundant_tunnel</span> <b>(Alias name: fec-separate-redundant-tunnel)</b>  Enable/disable forward error correction redundancy on separate tunnel. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>

@@ -4,8 +4,8 @@
 
 .. _fmgd_icap_localserver:
 
-fmgd_icap_localserver -- Device vdom icap local server.
-+++++++++++++++++++++++++++++++++++++++++++++++++++++++
+fmgd_icap_localserver -- Configure ICAP local server.
++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. versionadded:: 1.1.0
 
@@ -54,7 +54,7 @@ Parameters
  <li><span class="li-head">workspace_locking_timeout</span> - The maximum time in seconds to wait for other users to release workspace lock. <span class="li-normal">type: integer</span> <span class="li-required">required: false</span>  <span class="li-normal">default: 300</span> </li>
  <li><span class="li-head">device</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
  <li><span class="li-head">vdom</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
- <li><span class="li-head">icap_localserver</span> - Device vdom icap local server <span class="li-normal">type: dict</span></li>
+ <li><span class="li-head">icap_localserver</span> - Configure ICAP local server. <span class="li-normal">type: dict</span></li>
  <ul class="ul-self">
  <li><span class="li-head">icap_incoming_port</span> <b>(Alias name: icap-incoming-port)</b>  Accept incoming icap requests on one or more ports (0 - 65535, default = 1344). <span class="li-normal">type: int</span>
  <a id='label0' href="javascript:ContentClick('label1', 'label0');" onmouseover="ContentPreview('label1');" onmouseout="ContentUnpreview('label1');" title="click to collapse or expand..."> more... </a>
@@ -225,7 +225,7 @@ Examples
     connection: httpapi
     gather_facts: false
     tasks:
-      - name: Device vdom icap local server
+      - name: Configure ICAP local server.
         fortinet.fmgdevice.fmgd_icap_localserver:
           # workspace_locking_adom: <global or your adom name>
           device: <your own value>

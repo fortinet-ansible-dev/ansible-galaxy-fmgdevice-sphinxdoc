@@ -508,6 +508,12 @@ Parameters
  </li>
  </ul>
  </li>
+ <li><span class="li-head">dns_result_preference</span> <b>(Alias name: dns-result-preference)</b>  Configure dns result preference (default = ipv46). <span class="li-normal">type: str</span> <span class="li-normal">choices: [ipv4-only, ipv6-only, ipv46]</span>
+ <a id='label148' href="javascript:ContentClick('label149', 'label148');" onmouseover="ContentPreview('label149');" onmouseout="ContentUnpreview('label149');" title="click to collapse or expand..."> more... </a>
+ <div id="label149" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -612,6 +618,7 @@ Examples
             #   - name: <string>
             #     service_connector: <list or string>
             #     url_pattern: <string>
+            # dns_result_preference: <value in [ipv4-only, ipv6-only, ipv46]>
 
 
 Return Values

@@ -170,6 +170,12 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.8 -> v7.4.11</code></p>
  </div>
  </li>
+ <li><span class="li-head">tls_handshake_mode</span> <b>(Alias name: tls-handshake-mode)</b>  Proxy-mode tls handshake negotiation behaviour. <span class="li-normal">type: str</span> <span class="li-normal">choices: [sync, dual]</span>
+ <a id='label38' href="javascript:ContentClick('label39', 'label38');" onmouseover="ContentPreview('label39');" onmouseout="ContentUnpreview('label39');" title="click to collapse or expand..."> more... </a>
+ <div id="label39" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -219,6 +225,7 @@ Examples
             # unsupported_ssl: <value in [bypass, inspect, block]>
             # untrusted_cert: <value in [allow, block, ignore]>
             # allow_invalid_server_cert: <value in [disable, enable]>
+            # tls_handshake_mode: <value in [sync, dual]>
 
 
 Return Values

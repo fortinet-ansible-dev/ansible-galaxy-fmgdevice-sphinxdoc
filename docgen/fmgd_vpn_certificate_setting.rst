@@ -291,6 +291,24 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">certname_mldsa44</span> <b>(Alias name: certname-mldsa44)</b>  10496 bit ml-dsa key certificate for re-signing server certificates for ssl inspection. <span class="li-normal">type: list</span>
+ <a id='label78' href="javascript:ContentClick('label79', 'label78');" onmouseover="ContentPreview('label79');" onmouseout="ContentUnpreview('label79');" title="click to collapse or expand..."> more... </a>
+ <div id="label79" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">certname_mldsa65</span> <b>(Alias name: certname-mldsa65)</b>  15616 bit ml-dsa key certificate for re-signing server certificates for ssl inspection. <span class="li-normal">type: list</span>
+ <a id='label80' href="javascript:ContentClick('label81', 'label80');" onmouseover="ContentPreview('label81');" onmouseout="ContentUnpreview('label81');" title="click to collapse or expand..."> more... </a>
+ <div id="label81" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">certname_mldsa87</span> <b>(Alias name: certname-mldsa87)</b>  20736 bit ml-dsa key certificate for re-signing server certificates for ssl inspection. <span class="li-normal">type: list</span>
+ <a id='label82' href="javascript:ContentClick('label83', 'label82');" onmouseover="ContentPreview('label83');" onmouseout="ContentUnpreview('label83');" title="click to collapse or expand..."> more... </a>
+ <div id="label83" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -359,6 +377,9 @@ Examples
             # strict_crl_check: <value in [disable, enable]>
             # vrf_select: <integer>
             # csr_include_device_sn: <value in [disable, enable]>
+            # certname_mldsa44: <list or string>
+            # certname_mldsa65: <list or string>
+            # certname_mldsa87: <list or string>
 
 
 Return Values

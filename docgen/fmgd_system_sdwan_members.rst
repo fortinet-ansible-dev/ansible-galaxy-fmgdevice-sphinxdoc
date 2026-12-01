@@ -236,6 +236,18 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">quota_usage_threshold</span> <b>(Alias name: quota-usage-threshold)</b>  Configure the threshold as a percentage of the cellular data quota set in the fortiextender dataplan. <span class="li-normal">type: int</span>
+ <a id='label60' href="javascript:ContentClick('label61', 'label60');" onmouseover="ContentPreview('label61');" onmouseout="ContentUnpreview('label61');" title="click to collapse or expand..."> more... </a>
+ <div id="label61" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">signal_strength_threshold</span> <b>(Alias name: signal-strength-threshold)</b>  Configure the threshold as a percentage of the maximum signal strength below which sdwan determines this fortiextender interface is unusable (1 - 100, default = 25). <span class="li-normal">type: int</span>
+ <a id='label62' href="javascript:ContentClick('label63', 'label62');" onmouseover="ContentPreview('label63');" onmouseout="ContentUnpreview('label63');" title="click to collapse or expand..."> more... </a>
+ <div id="label63" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -296,6 +308,8 @@ Examples
             # overage_volume_ratio: <integer>
             # overage_weight: <integer>
             # quota_limit: <integer>
+            # quota_usage_threshold: <integer>
+            # signal_strength_threshold: <integer>
 
 
 Return Values

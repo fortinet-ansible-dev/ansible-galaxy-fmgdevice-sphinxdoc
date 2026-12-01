@@ -232,7 +232,7 @@ Parameters
  </li>
  </ul>
  </li>
- <li><span class="li-head">pref_dns_result</span> <b>(Alias name: pref-dns-result)</b>  Prefer resolving addresses using the configured ipv4 or ipv6 dns server (default = ipv4). <span class="li-normal">type: str</span> <span class="li-normal">choices: [ipv4, ipv6, ipv4-strict, ipv6-strict]</span>
+ <li><span class="li-head">pref_dns_result</span> <b>(Alias name: pref-dns-result)</b>  Prefer resolving addresses using the configured ipv4 or ipv6 dns server (default = ipv4). <span class="li-normal">type: str</span> <span class="li-normal">choices: [ipv4, ipv6, ipv4-strict, ipv6-strict, ipv4-only, ipv6-only]</span>
  <a id='label58' href="javascript:ContentClick('label59', 'label58');" onmouseover="ContentPreview('label59');" onmouseout="ContentUnpreview('label59');" title="click to collapse or expand..."> more... </a>
  <div id="label59" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>

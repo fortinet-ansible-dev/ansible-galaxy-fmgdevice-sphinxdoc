@@ -918,6 +918,24 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">dp_based_failover</span> <b>(Alias name: dp-based-failover)</b>  Enable/disable dp based failover. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label284' href="javascript:ContentClick('label285', 'label284');" onmouseover="ContentPreview('label285');" onmouseout="ContentUnpreview('label285');" title="click to collapse or expand..."> more... </a>
+ <div id="label285" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">memory_failover_board_failure_tolerance</span> <b>(Alias name: memory-failover-board-failure-tolerance)</b>  Slbc worker board high memory failover threshold as a percentage (default = 0). <span class="li-normal">type: int</span>
+ <a id='label286' href="javascript:ContentClick('label287', 'label286');" onmouseover="ContentPreview('label287');" onmouseout="ContentUnpreview('label287');" title="click to collapse or expand..."> more... </a>
+ <div id="label287" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">secondary_fim_worker_status</span> <b>(Alias name: secondary-fim-worker-status)</b>  Enable/disable secondary fim worker status in ha election. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label288' href="javascript:ContentClick('label289', 'label288');" onmouseover="ContentPreview('label289');" onmouseout="ContentUnpreview('label289');" title="click to collapse or expand..."> more... </a>
+ <div id="label289" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.2 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -1092,6 +1110,9 @@ Examples
             #     min_members: <integer>
             #     name: <string>
             # link_group_monitor: <list or string>
+            # dp_based_failover: <value in [disable, enable]>
+            # memory_failover_board_failure_tolerance: <integer>
+            # secondary_fim_worker_status: <value in [disable, enable]>
 
 
 Return Values

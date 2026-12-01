@@ -86,6 +86,12 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.8 -> v7.4.11</code>, <code class="docutils literal notranslate">v7.6.4 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">pqc_policy</span> <b>(Alias name: pqc-policy)</b>  Enable/disable using post-quantum cryptography for tls connection (default = enable). <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label10' href="javascript:ContentClick('label11', 'label10');" onmouseover="ContentPreview('label11');" onmouseout="ContentUnpreview('label11');" title="click to collapse or expand..."> more... </a>
+ <div id="label11" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -121,6 +127,7 @@ Examples
             # secure: <value in [none, starttls, pop3s]>
             # server: <string>
             # ssl_min_proto_version: <value in [default, TLSv1, TLSv1-1, ...]>
+            # pqc_policy: <value in [disable, enable]>
 
 
 Return Values

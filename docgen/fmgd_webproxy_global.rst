@@ -310,7 +310,13 @@ Parameters
  <li><span class="li-head">ssl_bypass_cache</span> <b>(Alias name: ssl-bypass-cache)</b>  Enable/disable ssl bypass cache. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
  <a id='label84' href="javascript:ContentClick('label85', 'label84');" onmouseover="ContentPreview('label85');" onmouseout="ContentUnpreview('label85');" title="click to collapse or expand..."> more... </a>
  <div id="label85" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.7 -> v7.6.7</code>, <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">max_header_field_count</span> <b>(Alias name: max-header-field-count)</b>  Maximum number of header fields per http message (32 - 1024, default = 256). <span class="li-normal">type: int</span>
+ <a id='label86' href="javascript:ContentClick('label87', 'label86');" onmouseover="ContentPreview('label87');" onmouseout="ContentUnpreview('label87');" title="click to collapse or expand..."> more... </a>
+ <div id="label87" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
  </div>
  </li>
  </ul>
@@ -385,6 +391,7 @@ Examples
             # policy_partial_match: <value in [disable, enable]>
             # auth_sign_timeout: <integer>
             # ssl_bypass_cache: <value in [disable, enable]>
+            # max_header_field_count: <integer>
 
 
 Return Values

@@ -179,7 +179,7 @@ Parameters
  <li><span class="li-head">_seq_num</span> <b>(Alias name: _seq-num)</b>  Seq num. <span class="li-normal">type: int</span>
  <a id='label40' href="javascript:ContentClick('label41', 'label40');" onmouseover="ContentPreview('label41');" onmouseout="ContentUnpreview('label41');" title="click to collapse or expand..."> more... </a>
  <div id="label41" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.4 -> latest</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.6.4 -> v8.0.0</code></p>
  </div>
  </li>
  </ul>

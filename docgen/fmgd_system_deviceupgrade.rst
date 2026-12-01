@@ -55,13 +55,13 @@ Parameters
  <li><span class="li-head">device</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
  <li><span class="li-head">system_deviceupgrade</span> - Independent upgrades for managed devices. <span class="li-normal">type: dict</span></li>
  <ul class="ul-self">
- <li><span class="li-head">device_type</span> <b>(Alias name: device-type)</b>  Fortinet device type. <span class="li-normal">type: str</span> <span class="li-normal">choices: [fortigate, fortiswitch, fortiap, fortiextender, fortiproxy]</span>
+ <li><span class="li-head">device_type</span> <b>(Alias name: device-type)</b>  Fortinet device type. <span class="li-normal">type: str</span> <span class="li-normal">choices: [fortigate, fortiswitch, fortiap, fortiextender, fortiproxy, fortitelemetry]</span>
  <a id='label0' href="javascript:ContentClick('label1', 'label0');" onmouseover="ContentPreview('label1');" onmouseout="ContentUnpreview('label1');" title="click to collapse or expand..."> more... </a>
  <div id="label1" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">failure_reason</span> <b>(Alias name: failure-reason)</b>  Upgrade failure reason. <span class="li-normal">type: str</span> <span class="li-normal">choices: [none, internal, timeout, device-type-unsupported, download-failed, device-missing, version-unavailable, staging-failed, reboot-failed, device-not-reconnected, node-not-ready, no-final-confirmation, no-confirmation-query, config-error-log-nonempty, node-failed, csf-tree-not-supported, firmware-changed, image-missing, suspension-timeout]</span>
+ <li><span class="li-head">failure_reason</span> <b>(Alias name: failure-reason)</b>  Upgrade failure reason. <span class="li-normal">type: str</span> <span class="li-normal">choices: [none, internal, timeout, device-type-unsupported, download-failed, device-missing, version-unavailable, staging-failed, reboot-failed, device-not-reconnected, node-not-ready, no-final-confirmation, no-confirmation-query, config-error-log-nonempty, node-failed, csf-tree-not-supported, firmware-changed, image-missing, suspension-timeout, incompatible-version]</span>
  <a id='label2' href="javascript:ContentClick('label3', 'label2');" onmouseover="ContentPreview('label3');" onmouseout="ContentUnpreview('label3');" title="click to collapse or expand..."> more... </a>
  <div id="label3" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>

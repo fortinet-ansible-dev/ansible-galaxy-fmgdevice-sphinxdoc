@@ -1313,31 +1313,31 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community</span> <b>(Alias name: send-community)</b>  Ipv4 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community</span> <b>(Alias name: send-community)</b>  Ipv4 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label416' href="javascript:ContentClick('label417', 'label416');" onmouseover="ContentPreview('label417');" onmouseout="ContentUnpreview('label417');" title="click to collapse or expand..."> more... </a>
  <div id="label417" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_evpn</span> <b>(Alias name: send-community-evpn)</b>  Enable/disable sending community attribute to neighbor for l2vpn evpn address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_evpn</span> <b>(Alias name: send-community-evpn)</b>  Enable/disable sending community attribute to neighbor for l2vpn evpn address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label418' href="javascript:ContentClick('label419', 'label418');" onmouseover="ContentPreview('label419');" onmouseout="ContentUnpreview('label419');" title="click to collapse or expand..."> more... </a>
  <div id="label419" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_vpnv4</span> <b>(Alias name: send-community-vpnv4)</b>  Send community attribute to neighbor for vpnv4 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_vpnv4</span> <b>(Alias name: send-community-vpnv4)</b>  Send community attribute to neighbor for vpnv4 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label420' href="javascript:ContentClick('label421', 'label420');" onmouseover="ContentPreview('label421');" onmouseout="ContentUnpreview('label421');" title="click to collapse or expand..."> more... </a>
  <div id="label421" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_vpnv6</span> <b>(Alias name: send-community-vpnv6)</b>  Enable/disable sending community attribute to this neighbor for vpnv6 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_vpnv6</span> <b>(Alias name: send-community-vpnv6)</b>  Enable/disable sending community attribute to this neighbor for vpnv6 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label422' href="javascript:ContentClick('label423', 'label422');" onmouseover="ContentPreview('label423');" onmouseout="ContentUnpreview('label423');" title="click to collapse or expand..."> more... </a>
  <div id="label423" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community6</span> <b>(Alias name: send-community6)</b>  Ipv6 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community6</span> <b>(Alias name: send-community6)</b>  Ipv6 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label424' href="javascript:ContentClick('label425', 'label424');" onmouseover="ContentPreview('label425');" onmouseout="ContentUnpreview('label425');" title="click to collapse or expand..."> more... </a>
  <div id="label425" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
@@ -2347,31 +2347,31 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community</span> <b>(Alias name: send-community)</b>  Ipv4 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community</span> <b>(Alias name: send-community)</b>  Ipv4 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label760' href="javascript:ContentClick('label761', 'label760');" onmouseover="ContentPreview('label761');" onmouseout="ContentUnpreview('label761');" title="click to collapse or expand..."> more... </a>
  <div id="label761" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_evpn</span> <b>(Alias name: send-community-evpn)</b>  Enable/disable sending community attribute to neighbor for l2vpn evpn address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_evpn</span> <b>(Alias name: send-community-evpn)</b>  Enable/disable sending community attribute to neighbor for l2vpn evpn address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label762' href="javascript:ContentClick('label763', 'label762');" onmouseover="ContentPreview('label763');" onmouseout="ContentUnpreview('label763');" title="click to collapse or expand..."> more... </a>
  <div id="label763" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_vpnv4</span> <b>(Alias name: send-community-vpnv4)</b>  Send community attribute to neighbor for vpnv4 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_vpnv4</span> <b>(Alias name: send-community-vpnv4)</b>  Send community attribute to neighbor for vpnv4 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label764' href="javascript:ContentClick('label765', 'label764');" onmouseover="ContentPreview('label765');" onmouseout="ContentUnpreview('label765');" title="click to collapse or expand..."> more... </a>
  <div id="label765" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_vpnv6</span> <b>(Alias name: send-community-vpnv6)</b>  Enable/disable sending community attribute to this neighbor for vpnv6 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_vpnv6</span> <b>(Alias name: send-community-vpnv6)</b>  Enable/disable sending community attribute to this neighbor for vpnv6 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label766' href="javascript:ContentClick('label767', 'label766');" onmouseover="ContentPreview('label767');" onmouseout="ContentUnpreview('label767');" title="click to collapse or expand..."> more... </a>
  <div id="label767" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community6</span> <b>(Alias name: send-community6)</b>  Ipv6 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community6</span> <b>(Alias name: send-community6)</b>  Ipv6 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label768' href="javascript:ContentClick('label769', 'label768');" onmouseover="ContentPreview('label769');" onmouseout="ContentUnpreview('label769');" title="click to collapse or expand..."> more... </a>
  <div id="label769" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
@@ -3016,7 +3016,7 @@ Parameters
  <li><span class="li-head">_auto_override</span> Auto override. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span> <span class="li-normal">default: enable</span>
  <a id='label972' href="javascript:ContentClick('label973', 'label972');" onmouseover="ContentPreview('label973');" onmouseout="ContentUnpreview('label973');" title="click to collapse or expand..."> more... </a>
  <div id="label973" style="display:none">
- <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.7 -> v7.4.11</code>, <code class="docutils literal notranslate">v7.6.3 -> latest</code></p>
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.7 -> v7.4.11</code>, <code class="docutils literal notranslate">v7.6.3 -> v8.0.0</code></p>
  </div>
  </li>
  <li><span class="li-head">dampening6</span> Enable/disable ipv6 route-flap dampening. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
@@ -3066,6 +3066,80 @@ Parameters
  <div id="label989" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
+ </li>
+ <li><span class="li-head">route_origin_as_validation</span> <b>(Alias name: route-origin-as-validation)</b>  Enable/disable route origin as validation (default = disable). <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label990' href="javascript:ContentClick('label991', 'label990');" onmouseover="ContentPreview('label991');" onmouseout="ContentUnpreview('label991');" title="click to collapse or expand..."> more... </a>
+ <div id="label991" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">rpki_server</span> <b>(Alias name: rpki-server)</b>  Rpki server. <span class="li-normal">type: list</span>
+ <a id='label992' href="javascript:ContentClick('label993', 'label992');" onmouseover="ContentPreview('label993');" onmouseout="ContentUnpreview('label993');" title="click to collapse or expand..."> more... </a>
+ <div id="label993" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ <ul class="ul-self">
+ <li><span class="li-head">addr</span> Ipv4 address or fqdn of the server. <span class="li-normal">type: str</span>
+ <a id='label994' href="javascript:ContentClick('label995', 'label994');" onmouseover="ContentPreview('label995');" onmouseout="ContentUnpreview('label995');" title="click to collapse or expand..."> more... </a>
+ <div id="label995" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">connect_timer</span> <b>(Alias name: connect-timer)</b>  Rpki connect timer interval in seconds (1 - 7200, default = 5). <span class="li-normal">type: int</span>
+ <a id='label996' href="javascript:ContentClick('label997', 'label996');" onmouseover="ContentPreview('label997');" onmouseout="ContentUnpreview('label997');" title="click to collapse or expand..."> more... </a>
+ <div id="label997" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">expire_interval</span> <b>(Alias name: expire-interval)</b>  Rpki expire interval in seconds (600 - 172800, default = 7200). <span class="li-normal">type: int</span>
+ <a id='label998' href="javascript:ContentClick('label999', 'label998');" onmouseover="ContentPreview('label999');" onmouseout="ContentUnpreview('label999');" title="click to collapse or expand..."> more... </a>
+ <div id="label999" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">name</span> Name. <span class="li-normal">type: str</span>
+ <a id='label1000' href="javascript:ContentClick('label1001', 'label1000');" onmouseover="ContentPreview('label1001');" onmouseout="ContentUnpreview('label1001');" title="click to collapse or expand..."> more... </a>
+ <div id="label1001" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">port</span> Rpki server port. <span class="li-normal">type: int</span>
+ <a id='label1002' href="javascript:ContentClick('label1003', 'label1002');" onmouseover="ContentPreview('label1003');" onmouseout="ContentUnpreview('label1003');" title="click to collapse or expand..."> more... </a>
+ <div id="label1003" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">preference</span> Rpki cache server preference. <span class="li-normal">type: int</span>
+ <a id='label1004' href="javascript:ContentClick('label1005', 'label1004');" onmouseover="ContentPreview('label1005');" onmouseout="ContentUnpreview('label1005');" title="click to collapse or expand..."> more... </a>
+ <div id="label1005" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">refresh_interval</span> <b>(Alias name: refresh-interval)</b>  Rpki refresh interval in seconds (1 - 86400, default = 3600). <span class="li-normal">type: int</span>
+ <a id='label1006' href="javascript:ContentClick('label1007', 'label1006');" onmouseover="ContentPreview('label1007');" onmouseout="ContentUnpreview('label1007');" title="click to collapse or expand..."> more... </a>
+ <div id="label1007" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">retry_interval</span> <b>(Alias name: retry-interval)</b>  Rpki retry interval in seconds (1 - 7200, default = 600). <span class="li-normal">type: int</span>
+ <a id='label1008' href="javascript:ContentClick('label1009', 'label1008');" onmouseover="ContentPreview('label1009');" onmouseout="ContentUnpreview('label1009');" title="click to collapse or expand..."> more... </a>
+ <div id="label1009" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">shutdown</span> Enable/disable shutdown of this server. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label1010' href="javascript:ContentClick('label1011', 'label1010');" onmouseover="ContentPreview('label1011');" onmouseout="ContentUnpreview('label1011');" title="click to collapse or expand..."> more... </a>
+ <div id="label1011" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">transport</span> Transport layer protocol. <span class="li-normal">type: str</span> <span class="li-normal">choices: [TCP]</span>
+ <a id='label1012' href="javascript:ContentClick('label1013', 'label1012');" onmouseover="ContentPreview('label1013');" onmouseout="ContentUnpreview('label1013');" title="click to collapse or expand..."> more... </a>
+ <div id="label1013" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ </ul>
  </li>
  </ul>
  </ul>
@@ -3591,6 +3665,18 @@ Examples
             # dampening6_suppress: <integer>
             # dampening6_unreachability_half_life: <integer>
             # display_options: <integer>
+            # route_origin_as_validation: <value in [disable, enable]>
+            # rpki_server:
+            #   - addr: <string>
+            #     connect_timer: <integer>
+            #     expire_interval: <integer>
+            #     name: <string>
+            #     port: <integer>
+            #     preference: <integer>
+            #     refresh_interval: <integer>
+            #     retry_interval: <integer>
+            #     shutdown: <value in [disable, enable]>
+            #     transport: <value in [TCP]>
 
 
 Return Values

@@ -541,6 +541,18 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">gui_custom_table_menu_style</span> <b>(Alias name: gui-custom-table-menu-style)</b>  Table menu style that overrides the global setting for this admin. <span class="li-normal">type: str</span> <span class="li-normal">choices: [inline, bottom, top]</span>
+ <a id='label158' href="javascript:ContentClick('label159', 'label158');" onmouseover="ContentPreview('label159');" onmouseout="ContentUnpreview('label159');" title="click to collapse or expand..."> more... </a>
+ <div id="label159" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">gui_table_menu_style_type</span> <b>(Alias name: gui-table-menu-style-type)</b>  Use the global table menu style or a custom table menu style. <span class="li-normal">type: str</span> <span class="li-normal">choices: [custom, inherit]</span>
+ <a id='label160' href="javascript:ContentClick('label161', 'label160');" onmouseover="ContentPreview('label161');" onmouseout="ContentUnpreview('label161');" title="click to collapse or expand..."> more... </a>
+ <div id="label161" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -649,6 +661,8 @@ Examples
             # gui_custom_theme: <list or string>
             # gui_theme: <value in [melongene, mariner, neutrino, ...]>
             # gui_theme_type: <value in [predefined, custom]>
+            # gui_custom_table_menu_style: <value in [inline, bottom, top]>
+            # gui_table_menu_style_type: <value in [custom, inherit]>
 
 
 Return Values

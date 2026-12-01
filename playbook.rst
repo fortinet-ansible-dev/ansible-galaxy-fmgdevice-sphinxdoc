@@ -18,7 +18,7 @@ In our case we create a file named ``hosts``:
 This file specifies one FortiManager instance and some variables the instance are using.
 
 With Standard User/password authentication
-----------
+------------------------------------------
 
 ::
 
@@ -40,7 +40,7 @@ With Standard User/password authentication
    ansible_httpapi_validate_certs=false
 
 With REST API user token based authentication
-----------
+---------------------------------------------
 
 ::
 
@@ -66,7 +66,7 @@ Write the playbook
 ~~~~~~~~~~~~~~~~~~
 
 An Example with User/Password authentication
-----------
+--------------------------------------------
 
 Create the file ``test.yml``:
 
@@ -93,7 +93,7 @@ Create the file ``test.yml``:
 
 
 An Example with REST API user token based authentication
-----------
+--------------------------------------------------------
 
 Create the file ``test.yml``:
 

@@ -145,6 +145,18 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">scope</span> Configure the scope of access for the theme; global or specific vdom(s). <span class="li-normal">type: str</span> <span class="li-normal">choices: [global, vdom]</span>
+ <a id='label30' href="javascript:ContentClick('label31', 'label30');" onmouseover="ContentPreview('label31');" onmouseout="ContentUnpreview('label31');" title="click to collapse or expand..."> more... </a>
+ <div id="label31" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">vdom</span> Configure the list of virtual domain(s) this theme is allowed to be available in. <span class="li-normal">type: list</span>
+ <a id='label32' href="javascript:ContentClick('label33', 'label32');" onmouseover="ContentPreview('label33');" onmouseout="ContentUnpreview('label33');" title="click to collapse or expand..."> more... </a>
+ <div id="label33" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -189,6 +201,8 @@ Examples
             # selected_color: <string>
             # table_style: <value in [fill, float]>
             # theme_template: <value in [melongene, mariner, neutrino, ...]>
+            # scope: <value in [global, vdom]>
+            # vdom: <list or string>
 
 
 Return Values

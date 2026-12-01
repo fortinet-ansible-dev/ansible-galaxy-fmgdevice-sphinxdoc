@@ -936,31 +936,31 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community</span> <b>(Alias name: send-community)</b>  Ipv4 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community</span> <b>(Alias name: send-community)</b>  Ipv4 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label292' href="javascript:ContentClick('label293', 'label292');" onmouseover="ContentPreview('label293');" onmouseout="ContentUnpreview('label293');" title="click to collapse or expand..."> more... </a>
  <div id="label293" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_evpn</span> <b>(Alias name: send-community-evpn)</b>  Enable/disable sending community attribute to neighbor for l2vpn evpn address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_evpn</span> <b>(Alias name: send-community-evpn)</b>  Enable/disable sending community attribute to neighbor for l2vpn evpn address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label294' href="javascript:ContentClick('label295', 'label294');" onmouseover="ContentPreview('label295');" onmouseout="ContentUnpreview('label295');" title="click to collapse or expand..."> more... </a>
  <div id="label295" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_vpnv4</span> <b>(Alias name: send-community-vpnv4)</b>  Send community attribute to neighbor for vpnv4 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_vpnv4</span> <b>(Alias name: send-community-vpnv4)</b>  Send community attribute to neighbor for vpnv4 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label296' href="javascript:ContentClick('label297', 'label296');" onmouseover="ContentPreview('label297');" onmouseout="ContentUnpreview('label297');" title="click to collapse or expand..."> more... </a>
  <div id="label297" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community_vpnv6</span> <b>(Alias name: send-community-vpnv6)</b>  Enable/disable sending community attribute to this neighbor for vpnv6 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community_vpnv6</span> <b>(Alias name: send-community-vpnv6)</b>  Enable/disable sending community attribute to this neighbor for vpnv6 address family. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label298' href="javascript:ContentClick('label299', 'label298');" onmouseover="ContentPreview('label299');" onmouseout="ContentUnpreview('label299');" title="click to collapse or expand..."> more... </a>
  <div id="label299" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">send_community6</span> <b>(Alias name: send-community6)</b>  Ipv6 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both]</span>
+ <li><span class="li-head">send_community6</span> <b>(Alias name: send-community6)</b>  Ipv6 send community attribute to neighbor. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, standard, extended, both, large, all]</span>
  <a id='label300' href="javascript:ContentClick('label301', 'label300');" onmouseover="ContentPreview('label301');" onmouseout="ContentUnpreview('label301');" title="click to collapse or expand..."> more... </a>
  <div id="label301" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>

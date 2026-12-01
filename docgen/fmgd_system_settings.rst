@@ -1153,6 +1153,24 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.0 -> latest</code></p>
  </div>
  </li>
+ <li><span class="li-head">gui_app_detection_sdwan</span> <b>(Alias name: gui-app-detection-sdwan)</b>  Enable/disable allow app-detection based sd-wan. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label366' href="javascript:ContentClick('label367', 'label366');" onmouseover="ContentPreview('label367');" onmouseout="ContentUnpreview('label367');" title="click to collapse or expand..."> more... </a>
+ <div id="label367" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">gui_custom_application_classification</span> <b>(Alias name: gui-custom-application-classification)</b>  Enable/disable allow the creation and assignment of custom classification tags to application signatures. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label368' href="javascript:ContentClick('label369', 'label368');" onmouseover="ContentPreview('label369');" onmouseout="ContentUnpreview('label369');" title="click to collapse or expand..."> more... </a>
+ <div id="label369" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
+ <li><span class="li-head">gui_pcp_server</span> <b>(Alias name: gui-pcp-server)</b>  Enable/disable pcp server settings on the gui. <span class="li-normal">type: str</span> <span class="li-normal">choices: [disable, enable]</span>
+ <a id='label370' href="javascript:ContentClick('label371', 'label370');" onmouseover="ContentPreview('label371');" onmouseout="ContentUnpreview('label371');" title="click to collapse or expand..."> more... </a>
+ <div id="label371" style="display:none">
+ <p>Supported Version Ranges: <code class="docutils literal notranslate">v8.0.1 -> latest</code></p>
+ </div>
+ </li>
  </ul>
  </ul>
 
@@ -1365,6 +1383,9 @@ Examples
             # ike_tcp_service: <value in [disable, enable]>
             # ike_tls_service: <value in [disable, enable]>
             # vrf_local_ip_isolation: <value in [disable, enable]>
+            # gui_app_detection_sdwan: <value in [disable, enable]>
+            # gui_custom_application_classification: <value in [disable, enable]>
+            # gui_pcp_server: <value in [disable, enable]>
 
 
 Return Values

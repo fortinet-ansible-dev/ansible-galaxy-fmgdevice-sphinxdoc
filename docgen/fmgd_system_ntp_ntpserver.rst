@@ -85,7 +85,7 @@ Parameters
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.2.6 -> v7.2.12</code>, <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
  </div>
  </li>
- <li><span class="li-head">key_type</span> <b>(Alias name: key-type)</b>  Select ntp authentication type. <span class="li-normal">type: str</span> <span class="li-normal">choices: [SHA1, SHA256, MD5]</span>
+ <li><span class="li-head">key_type</span> <b>(Alias name: key-type)</b>  Select ntp authentication type. <span class="li-normal">type: str</span> <span class="li-normal">choices: [SHA1, SHA256, MD5, AES128]</span>
  <a id='label10' href="javascript:ContentClick('label11', 'label10');" onmouseover="ContentPreview('label11');" onmouseout="ContentUnpreview('label11');" title="click to collapse or expand..."> more... </a>
  <div id="label11" style="display:none">
  <p>Supported Version Ranges: <code class="docutils literal notranslate">v7.4.3 -> latest</code></p>
@@ -155,7 +155,7 @@ Examples
             # ip_type: <value in [IPv6, IPv4, Both]>
             # key: <list or string>
             # key_id: <integer>
-            # key_type: <value in [SHA1, SHA256, MD5]>
+            # key_type: <value in [SHA1, SHA256, MD5, ...]>
             # ntpv3: <value in [disable, enable]>
             # server: <string>
             # interface: <list or string>

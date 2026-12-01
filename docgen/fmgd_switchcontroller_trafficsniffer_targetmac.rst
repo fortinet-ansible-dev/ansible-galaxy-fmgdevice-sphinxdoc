@@ -54,6 +54,7 @@ Parameters
  <li><span class="li-head">workspace_locking_timeout</span> - The maximum time in seconds to wait for other users to release workspace lock. <span class="li-normal">type: integer</span> <span class="li-required">required: false</span>  <span class="li-normal">default: 300</span> </li>
  <li><span class="li-head">device</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
  <li><span class="li-head">vdom</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
+ <li><span class="li-head">traffic_sniffer</span> - The parameter in requested url <span class="li-normal">type: str</span> <span class="li-required">required: true</span> </li>
  <li><span class="li-head">switchcontroller_trafficsniffer_targetmac</span> - Sniffer MACs to filter. <span class="li-normal">type: dict</span></li>
  <ul class="ul-self">
  <li><span class="li-head">description</span> Description for the sniffer mac. <span class="li-normal">type: str</span>
@@ -108,6 +109,7 @@ Examples
           # workspace_locking_adom: <global or your adom name>
           device: <your own value>
           vdom: <your own value>
+          traffic_sniffer: <your own value>
           state: present # <value in [present, absent]>
           switchcontroller_trafficsniffer_targetmac:
             mac: "your value" # Required variable, string
